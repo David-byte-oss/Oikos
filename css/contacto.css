@@ -1,0 +1,59 @@
+.div_contenido_inicio{
+    background-color: #290c35;
+    align-items: center;
+    position: relative;
+    display: flex;
+}
+.img_contacto{
+    object-fit: cover;
+    height: 100vh;
+    width: 100vw;
+    opacity: 0.3;
+}
+.div_flecha{
+    justify-content: center;
+    position: absolute;
+    bottom: 10%;
+}
+.bordes_contacto{
+    margin-top: 1rem;
+}
+.boton_enviar{
+    border-color: #DA8E30;
+    background: -webkit-linear-gradient(0deg,#DA8E30, #FF7A1A );
+    color: #fff;
+    font-size: 0.9rem;
+    width: 105px;
+}
+
+
+@media (hover: hover) {
+
+}
+/* Safari 10.1+ */
+@media not all and (min-resolution:.001dpcm) {
+   
+}
+/* (1920x1080) Full HD Display */
+@media (min-width: 1920px) and (max-width: 2560px)  {
+ 
+}
+@media only screen and (max-width: 1200px){
+  
+    
+}
+/*laptops*/
+@media only screen and (max-width: 992px) {
+
+}
+/*tablets*/
+@media only screen and (max-width: 768px) {
+  
+}
+/*phone*/
+@media only screen and (max-width: 575px){
+  
+  .titulo{
+      font-size: 2rem;
+  }
+}

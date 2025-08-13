@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.3/dist/umd/popper.min.js"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-F3w7mX95PdgyTmZZMECAngseQB83DfGTowi0iMjiWaeVhAn4FJkqJByhZMI3AhiU" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.1/dist/js/bootstrap.min.js" ></script>
+    <link rel="stylesheet" href="css/index.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" href="imagenes/nav/oikos.png">
+
+    <title>OIKOS Pagos</title>
+</head>
+<body>
+    <div class="container-fluid" id="navbar" style="position: absolute;"></div>
+    <div class="row g-0 div_contenido_inicio" >
+         <video  width="" height="" loop autoplay muted playsinline poster="" class="video_inicio">
+            <source src="video/oikos.mp4" type="video/mp4">
+            <source src="" type="video/webm">
+            Lo sentimos, tu navegador no soporta la etiqueta de video.
+        </video>
+       <div class="row g-0 div_flecha">
+            <div class="col-md-4"></div>
+            <div class="col-md-7">
+                <img src="imagenes/index/oikos-03.svg" class="img-fluid" alt="">
+            </div>
+       </div>
+       <div class="row g-0" style="position: absolute;">
+            <div class="col-1 col-md-1 col-lg-1"></div>
+            <div class="col-6 col-md-3  col-lg-3">
+                <h1 class="titulo"><span style="font-weight: bold;">Soluciones</span> Administrativas y Financieras <span style="font-weight: bold;">Personalizadas</span>  </h1>
+            </div>
+            <div class="col-md-7"></div>
+        </div>
+    </div> 
+    <div class="container-fluid" id="footer"></div>
+
+</body>
+<script>
+     $(function(){
+      $("#navbar").load("navbar.html");
+      $("#footer").load("footer.html");
+    });
+</script>
+</html>

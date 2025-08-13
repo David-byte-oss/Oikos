@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.3/dist/umd/popper.min.js"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-F3w7mX95PdgyTmZZMECAngseQB83DfGTowi0iMjiWaeVhAn4FJkqJByhZMI3AhiU" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.1/dist/js/bootstrap.min.js" ></script>
+    <link rel="stylesheet" href="css/somos.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" href="imagenes/nav/oikos.png">
+
+
+    <title>Cobro Móvil</title>
+</head>
+<style>
+    .back_burbujas{
+        background-image: url('imagenes/somos/bisnet_bacgraund.webp');
+        background-position: top;
+        background-repeat: no-repeat;
+        background-size: contain;
+    }
+   
+    .footer{
+        position: unset !important;
+    }
+    .copy a{
+        color: #000000 !important;
+    }
+    .div_logo{
+        /* justify-content: center; */
+        position: absolute;
+        left: 8%;
+        z-index: 1;
+        top: 30%;
+        width: 100%;
+        /* text-align: -webkit-center; */
+        align-items: center
+    }
+    .img_icono_carousel{
+        width: 100px;
+    }
+    .img_somos{
+        opacity: unset; 
+    }
+    .img_icono_cobro{
+        width: 450px;
+        height: auto;
+    }
+    .bordes_contacto{
+        margin: 5% 0;
+        text-align: -webkit-center;
+        border-radius: 5px;
+    }
+    .btn_enviar{
+        border-color: transparent;
+        width: 100%;
+        background-color: #FFA100;
+        color: #ffffff;
+        border-radius: 10px;
+    }
+    .div_titulo{
+        text-align: -webkit-right;
+        justify-content: flex-end;
+        position: absolute;
+        /* margin-left: 20%; */
+        right: 25%;
+    }
+    @media (hover: hover) {
+        .boton_acceser:focus, .boton_acceder:hover , .boton_mas_informacion:hover{
+            color: #ffffff;
+        }
+    }
+     /*tablets*/
+  @media only screen and (max-width: 768px) {
+  }
+    /*phone*/
+  @media only screen and (max-width: 600px){
+    .div_logo{
+        text-align: -webkit-center;
+        
+    }
+    .img_somos{
+        height: 100dvh;
+        opacity: unset;
+        object-position: right;
+    }
+    .img_icono_cobro{
+        width: 250px;
+        height: auto;
+    }
+    .div_titulo{
+        text-align: -webkit-center;
+        justify-content: center;
+        right: unset;
+    }
+  }
+</style>
+<body>
+    <div class="container-fluid" id="navbar" style="position: absolute;"></div>
+    <div class="row g-0 div_contenido_inicio">
+        <img src="imagenes/cobro/cobromovil_oikos.webp" class="img_somos" alt="">
+        <div class="row g-0 div_titulo">
+           
+            <div class="col-10 col-md-5 col-lg-3">
+                <div class="row g-0 mt-5" style="justify-content: center;">
+                    <div class="">
+                        <img src="imagenes/cobro/cobro movil-02.png" class="img_icono_cobro" alt="">
+                    </div>
+                </div>
+                <form action="" class="mt-5">
+                    <input type="text" class="form-control rounded-pill  bordes_contacto" id="correo" placeholder="Correo" maxlength="50" required>
+                    <input type="text" class="form-control rounded-pill  bordes_contacto" id="nombre" placeholder="Contraseña" maxlength="50" required>
+                    <a href="https://cobromovil.bisnet.com.mx/cmfront/" target="_blank" rel="noopener noreferrer" style="text-decoration: none;">
+                        <button type="button" class="g-recaptcha rounded-pill btn btn_enviar" id="btn_enviar" name="btn_enviar"
+                      > Acceder a mi portal</button>
+                    </a>
+                </form>   
+            </div>
+        </div>
+    </div>
+    <!-- <div class="row g-0 "  style="justify-content: center;text-align: -webkit-center; position: relative; margin-top: -10%;">
+        <a href="https://cobromovil.bisnet.com.mx/cmfront/" target="_blank" rel="noopener noreferrer">
+            <div class="col-10 col-md-9 col-lg-6" >
+                <img src="imagenes/cobro/acceso_portal.svg" class="img-fluid" alt="">
+            </div>
+        </a>
+        
+    </div> -->
+    <div class="row g-0 back_burbujas">
+    <div class="row g-0 my-5" style="justify-content: center;text-align: -webkit-center;">
+        <div class="col-10 col-md-4">
+            <img src="imagenes/cobro/grafico.svg" class="img-fluid" alt="">
+        </div>
+    </div>
+    <!-- <div class="row g-0 my-5" style="justify-content: center;text-align: -webkit-center;">
+        <div class="col-10 col-md-9">
+            <h2 class="texto_morado" style="font-weight: bold;">Quiero 
+                 <a href="https://cobromovil.bisnet.com.mx/cmfront/" target="_blank" style="text-decoration: none;">
+                    <button type="button" class="btn rounded-pill boton_acceder">acceder</button>
+                </a>
+                a mi portal de cobros
+            </h2>
+        </div>
+    </div> -->
+    <div class="row g-0 my-5" style="justify-content: center;">
+        <div class="col-10 col-md-9">
+            <p >Terminales Punto de Venta (TPV’s), que permiten cobrar con tarjetas de crédito, débito y además de registrar los pagos en efectivo y/o transferencia. Son  TPV´s 100%, personalizadas con configuraciones rápidas, enfocadas a tu tipo de negocio y con un sistema integral que te permite:    </p>
+        </div>
+    </div>
+    <div class="row g-0 my-5" style="justify-content: center;">
+        <div class="col-10 col-md-4">
+            <div class="row g-0">
+                <div class="col-md-12 div_imagen">
+                  <img src="imagenes/cobro/tiempo.svg" class="img_modalidad" alt="">
+                </div> 
+                <div class="col-md-12 div_contenido">
+                    <p class="textos_slides" >Gestionar tu negocio en tiempo real</p>
+                    <p>A través de un reporteo  en el que puedes tener datos de todas tus ventas y un seguimiento de métricas clave para una toma de decisiones oportuna. </p>
+                </div>
+            </div>
+          </div>
+          <div class="col-md-1"></div>
+          <div class="col-10 col-md-4" >
+            <div class="row g-0">
+                <div class="col-md-12 div_imagen">
+                    <img src="imagenes/cobro/factura.svg" class="img_modalidad" alt="">
+                  </div> 
+                  <div class="col-md-12 div_contenido">
+                      <p class="textos_slides" >Facturas instantáneas</p>
+                      <p>Ingresa tus datos de facturación a la TPV y en cuestión de segundos, al concluir una compra puedes crear la factura desde ese instante, sin necesidad de requerir de un sistema adicional.  </p>
+                  </div>
+            </div>
+          </div>
+            
+    </div>
+    <div class="row g-0 my-5" style="justify-content: center;">
+        <div class="col-10 col-md-4">
+            <div class="row g-0">
+                <div class="col-md-12 div_imagen">
+                  <img src="imagenes/cobro/inventario.svg" class="img_modalidad" alt="">
+                </div> 
+                <div class="col-md-12 div_contenido">
+                    <p class="textos_slides" >Configurar y administrar tu inventario</p>
+                    <p>facilita el proceso de cobro y brinda una experiencia rápida y precisa.  </p>
+                </div>
+            </div>
+          </div>
+          <div class="col-md-1"></div>
+          <div class="col-10 col-md-4">
+            <div class="row g-0">
+                <div class="col-md-12 div_imagen">
+                    <img src="imagenes/cobro/usuarios.svg" class="img_modalidad" alt="">
+                  </div> 
+                  <div class="col-md-12 div_contenido">
+                      <p class="textos_slides" >Brindar accesos a otros usuarios</p>
+                      <p>Puedes asignar a otros usuarios el ingreso a su TPV.  </p>
+                  </div>
+            </div>
+          </div>
+            
+    </div>
+    <div class="row g-0 my-5" style="justify-content: center;">
+        <div class="col-10 col-md-4">
+            <div class="row g-0">
+                <div class="col-md-12 div_imagen">
+                  <img src="imagenes/cobro/catalogos.svg" class="img_modalidad" alt="">
+                </div> 
+                <div class="col-md-12 div_contenido">
+                    <p class="textos_slides" >Catálogos pre-montados </p>
+                    <p>Herramienta para tener control de tus productos e identificar fechas de caducidad, próximo desabastecimiento o simplemente solicitar la cantidad de piezas necesarias, de acuerdo con tu demanda.</p>
+                </div>
+            </div>
+          </div>
+          <div class="col-md-1"></div>
+          <div class="col-10 col-md-4" >
+            <div class="row g-0">
+                <div class="col-md-12 div_imagen">
+                    <img src="imagenes/cobro/propinas.svg" class="img_modalidad" alt="">
+                  </div> 
+                  <div class="col-md-12 div_contenido">
+                      <p class="textos_slides" >Divide propinas </p>
+                      <p>Al realizar un cobro puedes agregar  la propina de tus comensales de forma rápida y sencilla. </p>
+                  </div>
+            </div>
+          </div>
+    </div>
+    <div class="row g-0 my-5" style="justify-content: center;">
+        <div class="col-10 col-md-4">
+            <div class="row g-0">
+                <div class="col-md-12 div_imagen">
+                  <img src="imagenes/cobro/soporte.svg" class="img_modalidad" alt="">
+                </div> 
+                <div class="col-md-12 div_contenido">
+                    <p class="textos_slides" >Soporte </p>
+                    <p>Mesa de Ayuda disponible para resolver cualquier duda o consulta. </p>
+                </div>
+            </div>
+          </div>
+          <div class="col-md-1"></div>
+          <div class="col-10 col-md-4" >
+            <div class="row g-0">
+                <div class="col-md-12 div_imagen">
+                    <img src="imagenes/cobro/tickets.svg" class="img_modalidad" alt="">
+                  </div> 
+                  <div class="col-md-12 div_contenido">
+                      <p class="textos_slides" >Flexibilidad en tickets </p>
+                      <p>Genera tickets digitales o en papel según tus preferencias o la de tus clientes.  </p>
+                  </div>
+            </div>
+          </div>
+    </div>
+    <div class="row g-0 my-5" style="justify-content: center;text-align: -webkit-center;">
+        <div class="col-10 col-md-9">
+            <p class="texto_morado">Que el cobrar no sea un obstáculo para tus negocios ¡De eso nos aseguramos nosotros! </p>
+        </div>
+    </div>
+    <div class="row g-0 my-5" style="justify-content: center;text-align: -webkit-center;">
+        <div class="col-10 col-md-9 col-lg-3">
+            <a href="mailto:clientes@cobromovil.mx">
+                <button type="button" class="btn rounded-pill  mt-4 boton_mas_informacion"  >Quiero más información</button>
+            </a>
+        </div>
+        <div class="col-10 col-md-9 col-lg-3">
+            <a href="https://cobromovil.bisnet.com.mx/cmfront/" target="_blank" >
+                <button type="button" class="btn rounded-pill  mt-4 boton_acceder"  >Acceder a mi portal</button>
+            </a>
+        </div>
+    </div>
+</div>
+    <div class="row g-0 mt-2" style="justify-content: center;text-align: -webkit-center;">
+        <div class="">
+            <img src="imagenes/somos/oikos-09.svg" class="img_icono_footer" alt="">
+        </div>
+    </div>   
+    <div class="container-fluid" id="footer"></div>
+
+</body>
+<script>
+     $(function(){
+      $("#navbar").load("navbar.html");
+      $("#footer").load("footer.html");
+    });
+</script>
+</html>

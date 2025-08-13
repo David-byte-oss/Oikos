@@ -1,0 +1,344 @@
+<style>
+  .navbar{
+    padding: 0 7%;
+    z-index: 600;
+    height: 90px;
+    margin-top: 15px;
+  }
+
+  .nav-link{
+    color: white ;
+    text-align: center;
+    /* font-size: 0.9rem !important; */
+  }
+
+  .nav-link_negro{
+    color: #000000 ;
+  }
+  .navbar-nav li a{
+    font-family: galvji;
+    font-size: 1.1rem;
+  }
+  .color_modal{
+    background: #2c3f91
+  }
+  .div_iconos{
+    margin: 10px 10px 10px 10px;
+  }
+  .iconos_contacto_nav{
+    width: 20px;
+  }
+  /* .bullet_nosotros{
+    
+  } */
+ 
+  /* .dropdown  .dropdown-item:hover{
+    background-color: rgba(255, 255, 255, 1) !important;
+    
+  } */
+  #imagen_menu{
+    display: none;
+  }
+  .logo_navbar{
+    background-image: url("imagenes/nav/logo_nav.svg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center center;
+    width: 70px;
+    height: 60px;
+  }
+  
+  /* .color_offcanvas{
+    background-color: rgb(40, 50, 55, 0.7);
+  } */
+  .dropdown-menu{
+    padding: 0;
+    text-align: -webkit-center;
+  }
+  .dropdown-menu li a{
+    color: #ffffff;
+    font-size: 1rem;
+  }
+  .dropdown-menu li a:hover{
+    /* background-color: linear-gradient(0deg,#46066F, #C0087E); */
+    /* background: linear-gradient(90deg,#46066F, #C0087E); */
+    color: #ffffff;
+  }
+  .div_redes_nav{
+    background-color: #f2f2f2;
+  }
+  .navbar-nav .nav-item{
+    margin: 0 2%;
+
+  }
+  /* button:focus:not(:focus-visible) {
+    outline: 0 !important;
+    border: none !important; 
+  } */
+  button:focus:not(:focus-visible) {
+    box-shadow: none;
+  }
+  .nav-link:focus, .nav-link:hover {
+    color: #ffffff;
+}
+</style>
+<nav class="navbar navbar-expand-lg " >
+  <a href="index.html" class="navbar-brand" >
+    <!-- <div class="logo_navbar">
+
+    </div> -->
+    <img class="img-fluid logo_navbar" src="imagenes/nav/logo_nav.svg"  style="width: 100px; height: auto;" >
+  </a>
+
+  <button type="button" class="navbar-toggler" data-bs-toggle="offcanvas" data-bs-target="#offcanvasExample" >
+      <img id="img-navbar-collapse" class="img-fluid hamburgesa_logo" src="imagenes/nav/menu_hamburgesa.svg" style="width: 10px">
+  </button>
+
+  <div  id="navbarnav" class="collapse navbar-collapse" style="justify-content: flex-end;">
+    <ul class="navbar-nav" style="font-family: tamil sangam; margin-right: 7%;">
+      <li class="nav-item ">
+        <a class="nav-link bullet_servicios" href="quienes_somos.html" style="width: 200px;">¿QUIENÉS SOMOS?</a>
+      </li>
+      <li class="nav-item ">
+          <!-- <a class="nav-link bullet_nosotros" href="nosotros.html" style="width: 100px">Nosotros</a> -->
+      </li>
+      <li class="nav-item ">
+        <div class="dropdown">
+          
+          <a class="nav-link " href="#" role="button" id="dropdownMenuLink" data-bs-toggle="dropdown" aria-expanded="false">
+           <!-- SERVICIOS -->
+           <img src="imagenes/nav/soluciones.svg" class="" width="120px" style="padding-top: 5px;" alt="">
+          </a>
+        
+          <ul class="dropdown-menu" aria-labelledby="dropdownMenuLink" style="background-color: rgba(255,255,255,0.6) !important;">
+            <li>
+              <a class="dropdown-item" href="factura.html"  >E-Factura</a>
+            </li>
+            <li>
+              <a class="dropdown-item" href="contabilidad.html" >Contabilidad</a>
+            </li>
+            <li>
+              <a class="dropdown-item" href="signet.html" >Signet</a>
+            </li>
+            <li>
+              <a class="dropdown-item" href="viaticos.html" >Viáticos</a>
+            </li>
+            <li>
+              <a class="dropdown-item" href="nomina.html" >Nómina</a>
+            </li>
+          </ul>
+        </div>
+        
+      </li>
+      <li  class="nav-item " >
+        <div class="dropdown">
+        <a class="nav-link bullet_cursos" href="cobro_movil.html" style="width: 150px" id="dropdownMenuLink_2" data-bs-toggle="dropdown" aria-expanded="false">PRODUCTOS</a>
+          <ul class="dropdown-menu" aria-labelledby="dropdownMenuLink_2" style="background-color: rgba(255,255,255,0.6) !important;">
+              <li>
+                <a class="dropdown-item" href="cobro_movil.html">Cobro Móvil</a>
+              </li>
+              <li>
+                <a class="dropdown-item" href="https://cobromovil.bisnet.com.mx/cmfront/" target="_blank" >Mi Portal</a>
+              </li>
+          </ul>
+        </div>
+      </li>
+      <!-- <li class="nav-item">
+        <a class="nav-link bullet_servicios" href="https://www.beevolution.mx/blog/" style="width: 100px">Blog</a>
+      </li> -->
+      <li  class="nav-item " >
+          <a class="nav-link bullet_cursos" href="contacto.html" style="width: 100px">CONTACTO</a>
+      </li>
+      <li  class="nav-item" >
+        <a class="nav-link bullet_cursos" href="https://api.whatsapp.com/send?phone=+52 55 64166046" style="width: 100px; padding: 4px 0 0 0;">
+          <img src="imagenes/Header/IconoWhats Be Evolution.svg" width="25px" height="auto" alt="">
+        </a>
+      </li>
+    </ul>
+    
+    
+  </div>
+  
+</nav>
+
+<style media="screen">
+  .offcanvas-start{
+    left: auto;
+    right: 0;
+    width: 300px !important;
+    transform: translateX(100%);
+  }
+
+  .offcanvas{
+    background-clip: border-box;
+  }
+
+  .offcanvas-header{
+    padding: 0;
+    justify-content: end;
+  }
+  .contenido{
+    text-align-last: right;-webkit-text-align-last:right
+  }
+  .contenido .dropdown-item{
+    font-size: 0.8rem;
+  }
+  .nav-item{
+    width: 100%;
+  }
+  .nav-link{
+    font-size: 1.1rem;
+  }
+
+  .dropdown-menu > li > a:hover {
+    background-color: #405059;
+  }
+  /* Safari 10.1+ */
+  @media not all and (min-resolution:.001dpcm) {
+          .offcanvas-header{
+            padding: 0;
+            justify-content: end;
+            -webkit-justify-content: flex-end;
+
+          }
+          .offcanvas-body{
+            justify-content: end;
+            -webkit-justify-content: flex-end;
+          }
+          .contenido{
+          justify-content: end;
+          -webkit-justify-content: flex-end;
+
+        }
+  }
+</style>
+
+
+<div class="offcanvas offcanvas-start color_offcanvas" tabindex="-1" id="offcanvasExample" aria-labelledby="offcanvasExampleLabel" style="background-color: #290c35;opacity: 0.9;">
+
+  <!--  -->
+  <!-- rgb(40, 50, 55, 0.7) -->
+
+  <div class="offcanvas-header" >
+    <!-- <button type="button" class="btn-close text-reset" data-bs-dismiss="offcanvas" aria-label="Close"></button> -->
+    <!-- <img src="imagenes/nav/be-evolution-cerrar.svg" class=" text-reset" data-bs-dismiss="offcanvas" aria-label="Close" alt=""> -->
+        <!-- <img src="imagenes/nav/be-evolution-cerrar.svg" alt=""  style="width: 60px; cursor: pointer;padding: 15px;" data-bs-dismiss="offcanvas" aria-label="Close"> -->
+
+  </div>
+
+  <div class="offcanvas-body">
+
+    <div class="container-fluid">
+
+      <div class="row" style="-webkit-justify-content: right;justify-content: right;">
+        <!-- <button type="button" class="btn-close btn-close-white text-reset" data-bs-dismiss="offcanvas" aria-label="Close" style="color:white; align-self: center;"></button> -->
+        <img src="imagenes/nav/cerrar.svg" alt="" class="boton_cerrar_menu" style="width: 50px; cursor: pointer;margin: 10px;" data-bs-dismiss="offcanvas" aria-label="Close">
+        <!-- <img id="img-navbar-collapse" class="img-fluid" src="imagenes/nav/be-evolution-menu.svg" style="width: 75px" onclick="window.location='index.html'"> -->
+      </div>
+
+      <div class="row pt-5 contenido">
+
+        <a class="nav-link py-4" href="quienes_somos.html" style="color:white ; font-size: 1.2rem !important; text-align: right;" >¿QUÍENÉS SOMOS?</a>
+        <a class="nav-link py-4" href="quienes_somos.html" style="color:white ; font-size: 1.2rem !important; text-align: right;" >SOLUCIONES</a>
+        <!-- <a class="nav-link dropdown-toggle py-4" data-bs-toggle="collapse" href="#collapseExample" role="button" aria-expanded="false" aria-controls="collapseExample" style="color:white ; font-size: 1.2rem !important; text-align: right;" >
+          SERVICIOS
+        </a> -->
+        <!-- <div class="collapse" id="collapseExample"> -->
+              <a class="dropdown-item" href="factura.html" style="color: #FFF !important;text-align: right;">E-FACTURA</a>
+              <!-- <a class="dropdown-item" href="cobro_movil.html" style="color: #FFF !important;text-align: right;">COBRO MÓVIL</a> -->
+              <a class="dropdown-item" href="contabilidad.html"  style="color: #FFF!important;text-align: right;">CONTABILIDAD</a>
+              <a class="dropdown-item" href="signet.html" style="color: #FFF !important;text-align: right;">SIGNET</a>
+              <a class="dropdown-item" href="viaticos.html" style="color: #FFF !important;text-align: right;">VIÁTICOS</a>
+              <a class="dropdown-item" href="nomina.html" style="color: #FFF !important;text-align: right;">NÓMINA</a>
+
+
+        <!-- </div> -->
+        <!-- <a class="nav-link py-4" href="https://api.whatsapp.com/send?phone=+52 55 64166046 " target="_blank" style="color:  #08b62b !important; font-size: 1.2rem !important; border-bottom: 1px solid rgb(255,255,255,0.5);text-align: right;" >WHATSAPP</a> -->
+        <!-- <a class="nav-link py-4" href="https://www.beevolution.mx/blog/" style="color:white ; font-size: 1.2rem !important; border-bottom: 1px solid rgba(255, 255, 255, 0.5);text-align: right;" >BLOG</a> -->
+        <a class="nav-link py-4" href="cobro_movil.html" style="color:white ; font-size: 1.2rem !important; text-align: right;" >PRODUCTOS</a>
+        <a class="dropdown-item" href="cobro_movil.html" style="color: #FFF !important;text-align: right;">Cobro Móvil</a>
+        <a class="dropdown-item" href="https://cobromovil.bisnet.com.mx/cmfront/" target="_blank" style="color: #FFF !important;text-align: right;">Mi portal</a>
+        <a class="nav-link py-4" href="contacto.html" style="color:white ; font-size: 1.2rem !important; text-align: right;" >CONTÁCTACTO</a>
+        
+
+      </div>
+
+    </div>
+
+
+  </div>
+
+</div>
+
+
+
+<style>
+.modal-content{
+        background-color:#dedce0;
+        border-radius: 10px;
+}
+.modal-title{
+  margin: 0% 0% 0% 30%;
+  color: #47197c;
+}
+#modal_aceptar{
+  background-color: #d51883;
+  border-color: #d51883;
+}
+</style>
+
+
+
+<script>
+  // $(".logo_navbar").attr("src","imagenes/Header/Logo Blanco Be Evolution.png");
+  //controlador para cambio de color de textos del nav
+   var controller_3= new ScrollMagic.Controller();
+    var tween_3 = gsap.timeline();
+    // tween_3.add(TweenMax.to($(".navbar_blanco"), 1.2, {opacity: 1}));
+        var scene = new ScrollMagic.Scene({
+          triggerElement: "#trigger1", 
+          triggerHook:0,
+          offset: 200,
+          tweenChanges: true
+        })
+
+    .setClassToggle(".nav-link","nav-link_negro")
+		// .addIndicators() // add indicators (requires plugin)
+		.addTo(controller_3);  
+
+
+    //controlador apra el cambio de imagen de fondo del nav
+    var controller= new ScrollMagic.Controller();
+    var tween= gsap.timeline();
+      // tween.add(TweenMax.to($(".navbar"), 1, {className:'navbar_blanco'}), "<5%");
+      // tween.add(TweenMax.to($(".navbar_blanco"), 1.2, {opacity: 1}), "<15%");
+      // tween.add(TweenMax.to($(".logo_navbar"),{ attr: {src: "imagenes/Header/Logo Blanco Be Evolution.png"}}));
+      var scene = new ScrollMagic.Scene({
+        triggerElement: "#trigger1", 
+        triggerHook:0,
+        offset: 200,
+        tweenChanges: true
+      })
+    .setVelocity(null,null,{duration: 4000, easing: "linear"})
+    .setTween(tween)
+    .setClassToggle(".navbar", "navbar_blanco")
+    // .addIndicators() // add indicators (requires plugin)
+    .addTo(controller);
+
+    //controlador para el cambio de imagen logo a morado
+    var controller_2= new ScrollMagic.Controller();
+    var tween_2= gsap.timeline();
+      // tween_2.add(TweenMax.to($("#logo_menu"), { attr: {duration: 1, opacity: 0 , src: "/imagenes/Header/Logo Morado Be Evolution.png"}}));
+      // tween.add(TweenMax.to($(".navbar_blanco"), 1.2, {opacity: 1}), "<15%");
+      var scene = new ScrollMagic.Scene({
+        triggerElement: "#trigger1", 
+        triggerHook:0,
+        offset: 200
+        // tweenChanges: true
+      })
+    .setTween(tween_2)
+    .setClassToggle(".logo_navbar", "logo_navbar-morado")
+    // .addIndicators() // add indicators (requires plugin)
+    .addTo(controller_2);
+    
+</script>

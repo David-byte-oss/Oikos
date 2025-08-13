@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.3/dist/umd/popper.min.js"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-F3w7mX95PdgyTmZZMECAngseQB83DfGTowi0iMjiWaeVhAn4FJkqJByhZMI3AhiU" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.1/dist/js/bootstrap.min.js" ></script>
+    <link rel="stylesheet" href="css/somos.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" href="imagenes/nav/oikos.png">
+
+
+    <title>E-Factura</title>
+</head>
+<style>
+    .footer{
+        position: unset !important;
+    }
+    .copy a{
+        color: #000000 !important;
+    }
+</style>
+<body>
+    <div class="container-fluid" id="navbar" style="position: absolute;"></div>
+    <div class="row g-0 div_contenido_inicio">
+        <img src="imagenes/factura/oikos factura.png" class="img_somos" alt="">
+        <div class="row g-0 div_titulo">
+            <div class="col-md-12">
+                <h1 class="titulos_secciones">E-Factura</h1>
+            </div>
+            <div class="row g-0 mt-5" style="justify-content: center;">
+                <div class="">
+                    <img src="imagenes/factura/icono.svg" class="img_icono_servicio" alt="">
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="row g-0 my-5" style="justify-content: center;text-align: -webkit-center;">
+        <div class="col-md-9">
+            <p ><span style="color: #1058A7;font-weight: bold;">A través de nuestra marca Bisnet.</p>
+        </div>
+    </div>
+    <div class="row g-0 my-5" style="justify-content: center;text-align: -webkit-center;">
+        <div class="col-md-9">
+            <img src="imagenes/factura/grafico.svg" class="img-fluid" alt="">
+        </div>
+    </div>
+    <div class="row g-0 my-5" style="justify-content: center;text-align: -webkit-center;">
+        <div class="col-md-9">
+            <p >Te brindamos una herramienta de administración en la nube con la <span style="color:#1058A7">emisión y recepción de Comprobantes Fiscales Digitales por Internet</span>  (CFDI) para que controles los ingresos y egresos con mayor agilidad, desde cualquier lugar y dispositivo. </p>
+        </div>
+    </div>
+    <div class="row g-0 my-5" style="justify-content: center;text-align: -webkit-center;">
+        <div class="col-md-9">
+            <p >Nos adaptamos a los procesos y sistemas internos de cada organización y con cada uno de los requerimientos del SAT.  </p>
+            <div class="row g-0 mt-5" style="justify-content: center;text-align: -webkit-center;">
+                <div class="">
+                    <img src="imagenes/factura/sat.svg" class="img_icono_servicio" alt="">
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="row g-0 my-5" style="justify-content: center;text-align: -webkit-center;">
+        <div class="col-md-9">
+            <p class="texto_morado">Nuestros más de 500 clientes, tanto grandes corporativos como PyMes respaldan nuestra experiencia en la Facturación Electrónica.  </p>
+        </div>
+    </div>
+    <div class="row g-0 my-5" style="justify-content: center;text-align: -webkit-center;">
+        <div class="col-md-9">
+            <button type="button" class="btn rounded-pill mt-4 boton_mas_informacion"  >Quiero más informacion</button>
+        </div>
+    </div>
+    <div class="row g-0 mt-2" style="justify-content: center;text-align: -webkit-center;">
+        <div class="">
+            <img src="imagenes/somos/oikos-09.svg" class="img_icono_footer" alt="">
+        </div>
+    </div>   
+    <div class="container-fluid" id="footer"></div>
+
+</body>
+<script>
+     $(function(){
+      $("#navbar").load("navbar.html");
+      $("#footer").load("footer.html");
+    });
+</script>
+</html>

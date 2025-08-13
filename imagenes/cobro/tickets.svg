@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Capa_1" data-name="Capa 1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 65 61">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: url(#linear-gradient);
+      }
+
+      .cls-1, .cls-2, .cls-3, .cls-4, .cls-5, .cls-6 {
+        stroke-width: 0px;
+      }
+
+      .cls-2 {
+        fill: url(#linear-gradient-4);
+      }
+
+      .cls-3 {
+        fill: url(#linear-gradient-2);
+      }
+
+      .cls-4 {
+        fill: url(#linear-gradient-3);
+      }
+
+      .cls-5 {
+        fill: url(#linear-gradient-5);
+      }
+
+      .cls-6 {
+        fill: url(#linear-gradient-6);
+      }
+    </style>
+    <linearGradient id="linear-gradient" x1="41.4" y1="58.38" x2="41.4" y2="21.91" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#2e3192"/>
+      <stop offset="1" stop-color="#29abe2"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-2" x1="41.4" x2="41.4" xlink:href="#linear-gradient"/>
+    <linearGradient id="linear-gradient-3" x1="32.5" x2="32.5" xlink:href="#linear-gradient"/>
+    <linearGradient id="linear-gradient-4" x1="29.53" x2="29.53" xlink:href="#linear-gradient"/>
+    <linearGradient id="linear-gradient-5" x1="29.53" x2="29.53" xlink:href="#linear-gradient"/>
+    <linearGradient id="linear-gradient-6" x1="29.53" x2="29.53" xlink:href="#linear-gradient"/>
+  </defs>
+  <g id="Line">
+    <path class="cls-1" d="M41.4,44.6c.55,0,.99-.44.99-.99v-1.98c0-.55-.44-.99-.99-.99s-.99.44-.99.99v1.98c0,.55.44.99.99.99Z"/>
+    <path class="cls-1" d="M41.4,50.54c.55,0,.99-.44.99-.99v-1.98c0-.55-.44-.99-.99-.99s-.99.44-.99.99v1.98c0,.55.44.99.99.99Z"/>
+    <path class="cls-3" d="M41.4,56.47c.55,0,.99-.44.99-.99v-1.98c0-.55-.44-.99-.99-.99s-.99.44-.99.99v1.98c0,.55.44.99.99.99Z"/>
+    <path class="cls-4" d="M53.27,36.69h-.65l-33.42-13.77c-.5-.21-1.08.03-1.29.53,0,0,0,0,0,0l-2.63,6.4c-.11.24-.11.52,0,.76.1.24.29.43.53.53l1.86.75c1.52.62,2.24,2.36,1.61,3.87,0,0,0,0,0,0-.15.34-.36.65-.62.91h-6.92c-.55,0-.99.44-.99.99v6.92c0,.55.44.99.99.99h1.98c1.64,0,2.97,1.33,2.96,2.97,0,1.64-1.33,2.96-2.96,2.96h-1.98c-.55,0-.99.44-.99.99v6.92c0,.55.44.99.99.99h41.54c.55,0,.99-.44.99-.99v-6.92c0-.55-.44-.99-.99-.99h-1.98c-1.64,0-2.97-1.33-2.97-2.97s1.33-2.97,2.97-2.97h1.98c.55,0,.99-.44.99-.99v-6.92c0-.55-.44-.99-.99-.99ZM18.39,30.07l-.91-.38,1.88-4.57,28.07,11.56h-26.43c0-.06.06-.11.08-.16,1.04-2.53-.16-5.42-2.69-6.46,0,0,0,0,0,0h0ZM52.28,43.61h-.99c-2.73,0-4.95,2.21-4.95,4.95s2.21,4.95,4.95,4.95h.99v4.95H12.72v-4.95h.99c2.73,0,4.95-2.21,4.95-4.95s-2.21-4.95-4.95-4.95h-.99v-4.95h39.56v4.95Z"/>
+    <path class="cls-2" d="M23.6,44.6h11.87c.55,0,.99-.44.99-.99s-.44-.99-.99-.99h-11.87c-.55,0-.99.44-.99.99s.44.99.99.99Z"/>
+    <path class="cls-5" d="M23.6,54.49h11.87c.55,0,.99-.44.99-.99s-.44-.99-.99-.99h-11.87c-.55,0-.99.44-.99.99s.44.99.99.99Z"/>
+    <path class="cls-6" d="M23.6,49.55h11.87c.55,0,.99-.44.99-.99s-.44-.99-.99-.99h-11.87c-.55,0-.99.44-.99.99s.44.99.99.99Z"/>
+  </g>
+</svg>
